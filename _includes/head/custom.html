@@ -33,6 +33,10 @@ html.dark #dark-toggle { background: #e6e6e6; color: #222; }
 .paper-box-image img:hover { transform: scale(2.5); z-index: 1000; box-shadow: 0 10px 30px rgba(0,0,0,.35); }
 .paper-box-image .badge { z-index: 10; }
 .paper-box-image img { width: 240px !important; height: 150px !important; max-height: none !important; object-fit: contain !important; background: #fff; }
+@media (min-width: 768px) {
+  .paper-box .paper-box-image { flex: 0 0 250px; min-width: 250px !important; max-width: 250px !important; }
+  .paper-box .paper-box-text { flex: 1; max-width: none !important; padding-left: 1.5em !important; }
+}
 </style>
 
 <script>
