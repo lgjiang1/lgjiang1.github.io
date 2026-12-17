@@ -210,3 +210,6 @@ Chun Zhang, Qiuying Pang, **Luguang Jiang**, Shoucai Wang, Xiufeng Yan, Sixue Ch
 - *2019 - 2021*, China Agricultural University, National Maize Improvement Center, He lab, Research Assistant
 - *2013 - 2019*, China Agricultural University, National Maize Improvement Center, He lab, Ph.D. in Crop Genetics and Breeding
 - *2009 - 2013*, Heilongjiang University, B.S. in Agronomy
+
+# 💰 Funding
+- *2021*, China Postdoctoral Science Foundation, ¥80,000
