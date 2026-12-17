@@ -20,4 +20,32 @@
 </script>
 <script src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/latest.js?config=TeX-MML-AM_CHTML' async></script>
 
+<style>
+html.dark { filter: invert(1) hue-rotate(180deg); background: #fff; }
+html.dark img, html.dark .badge { filter: invert(1) hue-rotate(180deg); }
+#dark-toggle { width: 34px; height: 34px; border-radius: 50%; border: none; background: #2b2b2b; color: #fff; font-size: 17px; cursor: pointer; line-height: 34px; padding: 0; vertical-align: middle; }
+.dark-toggle-item { padding-right: 0.5em; }
+</style>
+
+<script>
+if (localStorage.getItem('theme') === 'dark') document.documentElement.classList.add('dark');
+document.addEventListener('DOMContentLoaded', function () {
+  var b = document.createElement('button');
+  b.id = 'dark-toggle';
+  b.title = 'Toggle dark mode';
+  var setIcon = function () { b.textContent = document.documentElement.classList.contains('dark') ? '☀' : '☾'; };
+  setIcon();
+  b.onclick = function () {
+    var on = document.documentElement.classList.toggle('dark');
+    localStorage.setItem('theme', on ? 'dark' : 'light');
+    setIcon();
+  };
+  var li = document.createElement('li');
+  li.className = 'masthead__menu-item dark-toggle-item';
+  li.appendChild(b);
+  var menu = document.querySelector('#site-nav .visible-links');
+  if (menu) menu.insertBefore(li, menu.firstChild); else document.body.appendChild(b);
+});
+</script>
+
 <!-- end custom head snippets -->
