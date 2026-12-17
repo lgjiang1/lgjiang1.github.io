@@ -23,10 +23,13 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet 
 My research interest includes neural machine translation and computer vision. I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>).
 
 
-# 🔥 News
+# 📖 Educations
 
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+- *2023 - now*, University of Michigan, Department of Molecular, Cellular, and Developmental Biology, Marand Lab, Postdoctoral Researcher 
+- *2021 - 2023*, China Agricultural University, National Maize Improvement Center, He lab, Postdoctoral Researcher
+- *2019 - 2021*, China Agricultural University, National Maize Improvement Center, He lab, Research Assistant
+- *2013 - 2019*, China Agricultural University, National Maize Improvement Center, He lab, Ph.D. in Crop Genetics and Breeding
+- *2009 - 2013*, Heilongjiang University, B.S. in Agronomy
 
 # 📝 Publications & Preprints <small>(\* Equal contribution)</small>
 
@@ -221,13 +224,6 @@ Chun Zhang, Qiuying Pang, **Luguang Jiang**, Shoucai Wang, Xiufeng Yan, Sixue Ch
 </div>
 </div>
 
-# 📖 Educations
-
-- *2023 - now*, University of Michigan, Department of Molecular, Cellular, and Developmental Biology, Marand Lab, Postdoctoral Researcher 
-- *2021 - 2023*, China Agricultural University, National Maize Improvement Center, He lab, Postdoctoral Researcher
-- *2019 - 2021*, China Agricultural University, National Maize Improvement Center, He lab, Research Assistant
-- *2013 - 2019*, China Agricultural University, National Maize Improvement Center, He lab, Ph.D. in Crop Genetics and Breeding
-- *2009 - 2013*, Heilongjiang University, B.S. in Agronomy
 
 # 💰 Funding
 
