@@ -24,6 +24,7 @@ In the Marand Lab, I use single-cell genomics to study how cis-regulatory variat
 
 My research interests include single-cell genomics, population genetics, and plant epigenetics.
 
+<span class='anchor' id='educations'></span>
 # 📖 Educations
 
 - *2023 - now*, University of Michigan, Department of Molecular, Cellular, and Developmental Biology, Marand Lab, Postdoctoral Researcher 
@@ -32,6 +33,7 @@ My research interests include single-cell genomics, population genetics, and pla
 - *2013 - 2019*, China Agricultural University, National Maize Improvement Center, He lab, Ph.D. in Crop Genetics and Breeding
 - *2009 - 2013*, Heilongjiang University, B.S. in Agronomy
 
+<span class='anchor' id='publications'></span>
 # 📝 Publications & Preprints <small>(\* Equal contribution)</small>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Curr Opin Plant Biol 2026</div><img src='images/paper15.png' alt="paper15" width="100%"></div></div>
@@ -225,7 +227,7 @@ Chun Zhang, Qiuying Pang, **Luguang Jiang**, Shoucai Wang, Xiufeng Yan, Sixue Ch
 </div>
 </div>
 
-
+<span class='anchor' id='funding'></span>
 # 💰 Funding
 
 - *2021*, China Postdoctoral Science Foundation, ¥80,000
