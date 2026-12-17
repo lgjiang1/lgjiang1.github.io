@@ -36,8 +36,7 @@ if (localStorage.getItem('theme') === 'dark') document.documentElement.classList
 document.addEventListener('DOMContentLoaded', function () {
   var b = document.createElement('button');
   b.id = 'dark-toggle';
-  b.title = 'Toggle dark mode';
-  var setIcon = function () { b.textContent = document.documentElement.classList.contains('dark') ? '☀' : '☾'; };
+  var setIcon = function () { var d = document.documentElement.classList.contains('dark'); b.textContent = d ? '☀' : '☾'; b.title = d ? 'Switch to light mode' : 'Switch to dark mode'; };
   setIcon();
   b.onclick = function () {
     var on = document.documentElement.classList.toggle('dark');
