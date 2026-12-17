@@ -94,7 +94,7 @@ Alexandre P Marand, **Luguang Jiang**, Fabio Gomez-Cano, Mark AA Minow, Xuan Zha
 
 **[10]** [ZmSSRP1 facilitates the progression of RNA polymerase II and is essential for kernel development in maize](https://academic.oup.com/plcell/article/37/4/koaf071/8102235)
 
-Jin-Yu Wang, Qi Wang, Ye-Xiang Peng, **Lu-Guang Jiang**, Zi-Zheng Lu, Lei-Ming Zheng, Xiao-Han Li, Juan Liu, Jin-Cheng Long, Jing-Han Liu, et al.
+Jin-Yu Wang, Qi Wang, Ye-Xiang Peng, **Luguang Jiang**, Zi-Zheng Lu, Lei-Ming Zheng, Xiao-Han Li, Juan Liu, Jin-Cheng Long, Jing-Han Liu, et al.
 
 *The Plant Cell*, 2025, 37(4): koaf071
 </div>
@@ -118,7 +118,7 @@ Jin-Yu Wang, Qi Wang, Ye-Xiang Peng, **Lu-Guang Jiang**, Zi-Zheng Lu, Lei-Ming Z
 
 **[8]** [ZmRPN1 confers quantitative variation in pollen number and boosts hybrid seed production in maize](https://onlinelibrary.wiley.com/doi/full/10.1111/pbi.14105)
 
-Ting Guo, **Lu‐Guang Jiang**, Bo Li, Huan Jiang, Tong‐Xin Zheng, Jin‐Hong Luo, Yan He
+Ting Guo, **Luguang Jiang**, Bo Li, Huan Jiang, Tong‐Xin Zheng, Jin‐Hong Luo, Yan He
 
 *Plant Biotechnology Journal*, 2023, 21(10): 1978-1989
 </div>
@@ -154,7 +154,7 @@ Lili Li, Jie Wang, Zijia Yang, Yiling Zhao, Hui Jiang, **Luguang Jiang**, Wenya 
 
 **[5]** [Genome-wide association study reveals the genetic architecture of root hair length in maize](https://link.springer.com/article/10.1186/s12864-021-07961-z)
 
-Lin Liu, **Lu-Guang Jiang**, Jin-Hong Luo, Ai-Ai Xia, Li-Qun Chen, Yan He
+Lin Liu, **Luguang Jiang**, Jin-Hong Luo, Ai-Ai Xia, Li-Qun Chen, Yan He
 
 *BMC Genomics*, 2021, 22(1): 664
 </div>
@@ -165,7 +165,7 @@ Lin Liu, **Lu-Guang Jiang**, Jin-Hong Luo, Ai-Ai Xia, Li-Qun Chen, Yan He
 
 **[4]** [Characterization of proteome variation during modern maize Breeding](https://www.mcponline.org/article/S1535-9476(20)31870-3/fulltext)
 
-**Lu-Guang Jiang**, Bo Li, Sheng-Xue Liu, Hong-Wei Wang, Cui-Ping Li, Shu-Hui Song, Mary Beatty, Gina Zastrow-Hayes, Xiao-Hong Yang, Feng Qin, et al.
+**Luguang Jiang**, Bo Li, Sheng-Xue Liu, Hong-Wei Wang, Cui-Ping Li, Shu-Hui Song, Mary Beatty, Gina Zastrow-Hayes, Xiao-Hong Yang, Feng Qin, et al.
 
 *Molecular & Cellular Proteomics*, 2019, 18(2): 263-276
 </div>
