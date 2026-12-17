@@ -6,6 +6,7 @@ author_profile: true
 redirect_from: 
   - /about/
   - /about.html
+
 ---
 
 {% if site.google_scholar_stats_use_cdn %}
@@ -19,6 +20,8 @@ redirect_from:
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. Suspendisse condimentum, libero vel tempus mattis, risus risus vulputate libero, elementum fermentum mi neque vel nisl. Maecenas facilisis maximus dignissim. Curabitur mattis vulputate dui, tincidunt varius libero luctus eu. Mauris mauris nulla, scelerisque eget massa id, tincidunt congue felis. Sed convallis tempor ipsum rhoncus viverra. Pellentesque nulla orci, accumsan volutpat fringilla vitae, maximus sit amet tortor. Aliquam ultricies odio ut volutpat scelerisque. Donec nisl nisl, porttitor vitae pharetra quis, fringilla sed mi. Fusce pretium dolor ut aliquam consequat. Cras volutpat, tellus accumsan mattis molestie, nisl lacus tempus massa, nec malesuada tortor leo vel quam. Aliquam vel ex consectetur, vehicula leo nec, efficitur eros. Donec convallis non urna quis feugiat.
 
+My research interest includes neural machine translation and computer vision. I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>).
+
 
 # 🔥 News
 
@@ -27,7 +30,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet 
 
 # 📝 Publications & Preprints <small>(\* Equal contribution)</small>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Curr Opin Plant Biol 2026</div><img src='images/paper1.png' alt="paper1" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Curr Opin Plant Biol 2026</div><img src='images/paper15.png' alt="paper15" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 
@@ -40,7 +43,7 @@ Fabio Gomez Cano\*, **Luguang Jiang**\*, Alexandre P Marand
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">bioRxiv 2026</div><img src='images/paper2.png' alt="paper2" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">bioRxiv 2026</div><img src='images/paper14.png' alt="paper14" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 
@@ -53,7 +56,7 @@ Fabio Gomez-Cano, **Luguang Jiang**, Joshua D Welch, Alexandre P Marand
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">bioRxiv 2026</div><img src='images/paper3.png' alt="paper3" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">bioRxiv 2026</div><img src='images/paper13.png' alt="paper13" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 
@@ -66,7 +69,7 @@ Fabio Gomez-Cano, **Luguang Jiang**, Joshua D Welch, Alexandre P Marand
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">bioRxiv 2026</div><img src='images/paper4.png' alt="paper4" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">bioRxiv 2026</div><img src='images/paper12.png' alt="paper12" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 
@@ -79,7 +82,7 @@ Fabio Gomez-Cano\*, **Luguang Jiang**\*, Yoonjin Cho, Mariel Cruz-Gomez, Kook Hu
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Science 2025</div><img src='images/paper5.png' alt="paper5" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Science 2025</div><img src='images/paper11.png' alt="paper11" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 
@@ -92,7 +95,7 @@ Alexandre P Marand, **Luguang Jiang**, Fabio Gomez-Cano, Mark AA Minow, Xuan Zha
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Plant Cell 2025</div><img src='images/paper6.png' alt="paper6" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Plant Cell 2025</div><img src='images/paper10.png' alt="paper10" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 
@@ -105,7 +108,7 @@ Jin-Yu Wang, Qi Wang, Ye-Xiang Peng, **Luguang Jiang**, Zi-Zheng Lu, Lei-Ming Zh
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Plant Biotechnol J 2024</div><img src='images/paper7.png' alt="paper7" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Plant Biotechnol J 2024</div><img src='images/paper9.png' alt="paper9" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 
@@ -131,7 +134,7 @@ Ting Guo\*, **Luguang Jiang**\*, Bo Li, Huan Jiang, Tong‐Xin Zheng, Jin‐Hong
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">EMBO J 2022</div><img src='images/paper9.png' alt="paper9" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">EMBO J 2022</div><img src='images/paper7.png' alt="paper7" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 
@@ -144,7 +147,7 @@ Lili Li, Jie Wang, Zijia Yang, Yiling Zhao, Hui Jiang, **Luguang Jiang**, Wenya 
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">New Phytol 2021</div><img src='images/paper10.png' alt="paper10" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">New Phytol 2021</div><img src='images/paper6.png' alt="paper6" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 
@@ -157,7 +160,7 @@ Lili Li, Jie Wang, Zijia Yang, Yiling Zhao, Hui Jiang, **Luguang Jiang**, Wenya 
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">BMC Genomics 2021</div><img src='images/paper11.png' alt="paper11" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">BMC Genomics 2021</div><img src='images/paper5.png' alt="paper5" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 
@@ -170,7 +173,7 @@ Lin Liu, **Luguang Jiang**, Jin-Hong Luo, Ai-Ai Xia, Li-Qun Chen, Yan He
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Mol Cell Proteomics 2019</div><img src='images/paper12.png' alt="paper12" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Mol Cell Proteomics 2019</div><img src='images/paper4.png' alt="paper4" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 
@@ -182,7 +185,7 @@ Lin Liu, **Luguang Jiang**, Jin-Hong Luo, Ai-Ai Xia, Li-Qun Chen, Yan He
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Plant Cell 2018</div><img src='images/paper13.png' alt="paper13" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Plant Cell 2018</div><img src='images/paper3.png' alt="paper3" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 
@@ -194,7 +197,7 @@ Ming Xue\*, Jun Wang\*, **Luguang Jiang**\*, Minghui Wang, Sarah Wolfe, Wojciech
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Front Plant Sci 2018</div><img src='images/paper14.png' alt="paper14" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Front Plant Sci 2018</div><img src='images/paper2.png' alt="paper2" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 
@@ -206,7 +209,7 @@ Yazhong Wang\*, **Luguang Jiang**\*, Ting Zhang, Juli Jing, Yan He
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">J Exp Bot 2015</div><img src='images/paper15.png' alt="paper15" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">J Exp Bot 2015</div><img src='images/paper1.png' alt="paper1" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 
@@ -229,4 +232,3 @@ Chun Zhang, Qiuying Pang, **Luguang Jiang**, Shoucai Wang, Xiufeng Yan, Sixue Ch
 # 💰 Funding
 
 - *2021*, China Postdoctoral Science Foundation, ¥80,000
-
