@@ -231,3 +231,7 @@ Chun Zhang, Qiuying Pang, **Luguang Jiang**, Shoucai Wang, Xiufeng Yan, Sixue Ch
 # 💰 Funding
 
 - *2021*, China Postdoctoral Science Foundation, ¥80,000
+
+<br>
+<hr>
+<p style="text-align:center; color:#888; font-size:0.85em;">© {{ site.time | date: "%Y" }} Luguang Jiang · Last updated {{ site.time | date: "%B %Y" }}</p>
