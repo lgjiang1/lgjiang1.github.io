@@ -25,7 +25,7 @@ In the Marand Lab, I use single-cell genomics to study how cis-regulatory variat
 My research interests include single-cell genomics, population genetics, and plant epigenetics.
 
 <span class='anchor' id='educations'></span>
-# 📖 Educations
+# 📖 Education & Positions
 
 - *2023 - now*, University of Michigan, Department of Molecular, Cellular, and Developmental Biology, Marand Lab, Postdoctoral Researcher 
 - *2021 - 2023*, China Agricultural University, National Maize Improvement Center, He lab, Postdoctoral Researcher
