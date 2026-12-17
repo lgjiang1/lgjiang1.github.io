@@ -26,7 +26,7 @@ My research interest includes neural machine translation and computer vision. I 
 - *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
 - *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
 
-# 📝 Publications
+# 📝 Publications & Preprints <small>(\* Equal contribution)</small>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Curr Opin Plant Biol 2026</div><img src='images/paper1.png' alt="paper1" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -34,7 +34,7 @@ My research interest includes neural machine translation and computer vision. I 
 
 **[15]** [Rewiring the regulome: Evolution of plant cis-regulatory elements](https://www.sciencedirect.com/science/article/pii/S1369526626001378)
 
-Fabio Gomez Cano<sup>&#42;</sup>, **Luguang Jiang**<sup>&#42;</sup>, Alexandre P Marand
+Fabio Gomez Cano\*, **Luguang Jiang**\*, Alexandre P Marand
 
 *Current Opinion in Plant Biology*, 2026, 94: 102994
 </div>
@@ -70,7 +70,7 @@ Fabio Gomez-Cano, **Luguang Jiang**, Joshua D Welch, Alexandre P Marand
 
 **[12]** [Cell-specific dedifferentiation in Arabidopsis thaliana](https://www.biorxiv.org/content/10.64898/2026.05.21.726904v3.abstract)
 
-Fabio Gomez-Cano<sup>&#42;</sup>, **Luguang Jiang**<sup>&#42;</sup>, Yoonjin Cho, Mariel Cruz-Gomez, Kook Hui Ryu, Kelsey M Reed, Rachel Rivero, Lane Vitek, Bastiaan OR Bargmann, Alexandre P Marand, et al.
+Fabio Gomez-Cano\*, **Luguang Jiang**\*, Yoonjin Cho, Mariel Cruz-Gomez, Kook Hui Ryu, Kelsey M Reed, Rachel Rivero, Lane Vitek, Bastiaan OR Bargmann, Alexandre P Marand, et al.
 
 *bioRxiv*, 2026
 </div>
@@ -106,7 +106,7 @@ Jin-Yu Wang, Qi Wang, Ye-Xiang Peng, **Luguang Jiang**, Zi-Zheng Lu, Lei-Ming Zh
 
 **[9]** [MSH7 confers quantitative variation in pollen fertility and boosts grain yield in maize](https://onlinelibrary.wiley.com/doi/full/10.1111/pbi.14272)
 
-**Luguang Jiang**<sup>&#42;</sup>, Ting Guo<sup>&#42;</sup>, Xinyuan Song, Huan Jiang, Minhui Lu, Jinhong Luo, Vincenzo Rossi, Yan He
+**Luguang Jiang**\*, Ting Guo\*, Xinyuan Song, Huan Jiang, Minhui Lu, Jinhong Luo, Vincenzo Rossi, Yan He
 
 *Plant Biotechnology Journal*, 2024, 22(5): 1372-1386
 </div>
@@ -118,7 +118,7 @@ Jin-Yu Wang, Qi Wang, Ye-Xiang Peng, **Luguang Jiang**, Zi-Zheng Lu, Lei-Ming Zh
 
 **[8]** [ZmRPN1 confers quantitative variation in pollen number and boosts hybrid seed production in maize](https://onlinelibrary.wiley.com/doi/full/10.1111/pbi.14105)
 
-Ting Guo<sup>&#42;</sup>, **Luguang Jiang**<sup>&#42;</sup>, Bo Li, Huan Jiang, Tong‐Xin Zheng, Jin‐Hong Luo, Yan He
+Ting Guo\*, **Luguang Jiang**\*, Bo Li, Huan Jiang, Tong‐Xin Zheng, Jin‐Hong Luo, Yan He
 
 *Plant Biotechnology Journal*, 2023, 21(10): 1978-1989
 </div>
@@ -142,7 +142,7 @@ Lili Li, Jie Wang, Zijia Yang, Yiling Zhao, Hui Jiang, **Luguang Jiang**, Wenya 
 
 **[6]** [A natural single‐nucleotide polymorphism variant in sulfite reductase influences sulfur assimilation in maize](https://nph.onlinelibrary.wiley.com/doi/abs/10.1111/nph.17616)
 
-**Luguang Jiang**<sup>&#42;</sup>, Yan Wang<sup>&#42;</sup>, Aiai Xia, Qi Wang, Xiaolei Zhang, Joseph M Jez, Zhen Li, Weiming Tan, Yan He
+**Luguang Jiang**\*, Yan Wang\*, Aiai Xia, Qi Wang, Xiaolei Zhang, Joseph M Jez, Zhen Li, Weiming Tan, Yan He
 
 *New Phytologist*, 2021, 232(2): 692-704
 </div>
@@ -165,7 +165,7 @@ Lin Liu, **Luguang Jiang**, Jin-Hong Luo, Ai-Ai Xia, Li-Qun Chen, Yan He
 
 **[4]** [Characterization of proteome variation during modern maize Breeding](https://www.mcponline.org/article/S1535-9476(20)31870-3/fulltext)
 
-**Luguang Jiang**<sup>&#42;</sup>, Bo Li<sup>&#42;</sup>, Sheng-Xue Liu, Hong-Wei Wang, Cui-Ping Li, Shu-Hui Song, Mary Beatty, Gina Zastrow-Hayes, Xiao-Hong Yang, Feng Qin, et al.
+**Luguang Jiang**\*, Bo Li\*, Sheng-Xue Liu, Hong-Wei Wang, Cui-Ping Li, Shu-Hui Song, Mary Beatty, Gina Zastrow-Hayes, Xiao-Hong Yang, Feng Qin, et al.
 
 *Molecular & Cellular Proteomics*, 2019, 18(2): 263-276
 </div>
@@ -176,7 +176,7 @@ Lin Liu, **Luguang Jiang**, Jin-Hong Luo, Ai-Ai Xia, Li-Qun Chen, Yan He
 
 **[3]** [The number of meiotic double-strand breaks influences crossover distribution in Arabidopsis](https://academic.oup.com/plcell/article/30/10/2628/6099479)
 
-Ming Xue<sup>&#42;</sup>, Jun Wang<sup>&#42;</sup>, **Luguang Jiang**<sup>&#42;</sup>, Minghui Wang, Sarah Wolfe, Wojciech P Pawlowski, Yingxiang Wang, Yan He
+Ming Xue\*, Jun Wang\*, **Luguang Jiang**\*, Minghui Wang, Sarah Wolfe, Wojciech P Pawlowski, Yingxiang Wang, Yan He
 
 *The Plant Cell*, 2018, 30(10): 2628-2638
 </div>
@@ -187,7 +187,7 @@ Ming Xue<sup>&#42;</sup>, Jun Wang<sup>&#42;</sup>, **Luguang Jiang**<sup>&#42;<
 
 **[2]** [ZmCom1 is required for both mitotic and meiotic recombination in maize](https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2018.01005/full)
 
-Yazhong Wang<sup>&#42;</sup>, **Luguang Jiang**<sup>&#42;</sup>, Ting Zhang, Juli Jing, Yan He
+Yazhong Wang\*, **Luguang Jiang**\*, Ting Zhang, Juli Jing, Yan He
 
 *Frontiers in Plant Science*, 2018, 9: 1005
 </div>
