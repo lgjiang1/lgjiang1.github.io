@@ -34,7 +34,8 @@ My research interests include single-cell genomics, population genetics, and pla
 - *2009 - 2013*, Heilongjiang University, B.S. in Agronomy
 
 <span class='anchor' id='publications'></span>
-# 📝 Publications & Preprints <small>(\* Equal contribution)</small>
+# 📝 Publications & Preprints 
+<small>(\* Co-first author, \# Corresponding author)</small>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Curr Opin Plant Biol 2026</div><img src='images/paper15.png' alt="paper15" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
