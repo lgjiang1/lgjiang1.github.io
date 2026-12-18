@@ -233,40 +233,39 @@ Chun Zhang, Qiuying Pang, **Luguang Jiang**, Shoucai Wang, Xiufeng Yan, Sixue Ch
 - *2021*, China Postdoctoral Science Foundation, ¥80,000
 
 <br>
-<div style="text-align:center;">
-<svg id="dna-helix" width="180" height="30" viewBox="0 0 240 40" style="display:block; margin:0 auto;"></svg>
-<p style="color:#888; font-size:0.85em; margin-top:6px;">Luguang Jiang · Last updated {{ site.time | date: "%b %Y" }}</p>
-</div>
+<p style="text-align:center; color:#888; font-size:0.85em;">
+<svg class="dna-helix" width="54" height="18" viewBox="0 0 120 40" style="vertical-align:middle; margin-right:8px;"></svg>Luguang Jiang · Last updated {{ site.time | date: "%b %Y" }}<svg class="dna-helix" width="54" height="18" viewBox="0 0 120 40" style="vertical-align:middle; margin-left:8px;"></svg>
+</p>
 <script>
 (function () {
   
-var svg = document.getElementById('dna-helix');
-  
-if (!svg) return;
-  
-var NS = 'http://www.w3.org/2000/svg', P = 80, A = 14, C = 20, W = 240;
+var NS = 'http://www.w3.org/2000/svg', P = 80, A = 14, C = 20, W = 120, SPEED = 2;
   
 var cols = [['#5b8def', '#f4b740'], ['#ef6f6c', '#45c4a0']];
   
+var helices = [];
+  
+document.querySelectorAll('.dna-helix').forEach(function (svg) {
+    
 function mk(tag, attrs) { var e = document.createElementNS(NS, tag); for (var k in attrs) e.setAttribute(k, attrs[k]); svg.appendChild(e); return e; }
-  
+    
 var rungs = [];
-  
+    
 for (var x = 5; x < W; x += 10) {
-    
+      
 var c = cols[rungs.length % 2];
+      
+rungs.push({ x: x, a: mk('line', { x1: x, x2: x, stroke: c[0], 'stroke-width': 4, 'stroke-linecap': 'round' }), b: mk('line', { x1: x, x2: x, stroke: c[1], 'stroke-width': 4, 'stroke-linecap': 'round' }) });
     
-rungs.push({ x: x, a: mk('line', { x1: x, x2: x, stroke: c[0], 'stroke-width': 3.5, 'stroke-linecap': 'round' }), b: mk('line', { x1: x, x2: x, stroke: c[1], 'stroke-width': 3.5, 'stroke-linecap': 'round' }) });
-  
 }
+    
+helices.push({ rungs: rungs, s1: mk('path', { fill: 'none', stroke: '#3b6fb6', 'stroke-width': 3.5 }), s2: mk('path', { fill: 'none', stroke: '#8e5cc7', 'stroke-width': 3.5 }) });
   
-var s1 = mk('path', { fill: 'none', stroke: '#3b6fb6', 'stroke-width': 3 });
-  
-var s2 = mk('path', { fill: 'none', stroke: '#8e5cc7', 'stroke-width': 3 });
+});
   
 function frame(t) {
     
-var ph = t / 1000 * 1.5, d1 = '', d2 = '';
+var ph = t / 1000 * SPEED, d1 = '', d2 = '';
     
 for (var x = 0; x <= W; x += 4) {
       
@@ -278,15 +277,19 @@ d2 += (x ? 'L' : 'M') + x + ',' + (C - y).toFixed(1);
     
 }
     
-s1.setAttribute('d', d1); s2.setAttribute('d', d2);
-    
-rungs.forEach(function (r) {
+helices.forEach(function (h) {
       
+h.s1.setAttribute('d', d1); h.s2.setAttribute('d', d2);
+      
+h.rungs.forEach(function (r) {
+        
 var y = A * Math.sin(2 * Math.PI * r.x / P + ph);
-      
+        
 r.a.setAttribute('y1', C + y); r.a.setAttribute('y2', C);
-      
+        
 r.b.setAttribute('y1', C); r.b.setAttribute('y2', C - y);
+      
+});
     
 });
     
