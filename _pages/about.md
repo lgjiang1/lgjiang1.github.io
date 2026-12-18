@@ -44,7 +44,7 @@ My research interests include single-cell genomics, population genetics, and pla
 
 **[15]** Rewiring the regulome: Evolution of plant cis-regulatory elements
 
-Fabio Gomez Cano\*, **Luguang Jiang**\*, Alexandre P Marand
+Fabio Gomez Cano\*, **Luguang Jiang**\*, Alexandre P Marand\#
 
 (2026) [**Current Opinion in Plant Biology**](https://www.sciencedirect.com/science/article/pii/S1369526626001378)
 </div>
@@ -57,7 +57,7 @@ Fabio Gomez Cano\*, **Luguang Jiang**\*, Alexandre P Marand
 
 **[14]** Empirical Estimation of Ambient Contamination in Combinatorial Single-Cell Methods Using Multi-Reference Mapping
 
-Fabio Gomez-Cano, **Luguang Jiang**, Joshua D Welch, Alexandre P Marand
+Fabio Gomez-Cano, **Luguang Jiang**, Joshua D Welch, Alexandre P Marand\#
 
 (2026) [**bioRxiv**](https://www.biorxiv.org/content/10.64898/2026.09.11.750809v1.abstract)
 </div>
@@ -70,7 +70,7 @@ Fabio Gomez-Cano, **Luguang Jiang**, Joshua D Welch, Alexandre P Marand
 
 **[13]** Cell-type-specific regulatory variation shapes maize heterosis
 
-**Luguang Jiang**, Fabio Gomez-Cano, Juncheng Luo, Mark AA Minow, Alexandre P Marand
+**Luguang Jiang**, Fabio Gomez-Cano, Juncheng Luo, Mark AA Minow, Alexandre P Marand\#
 
 (2026) [**bioRxiv**](https://www.biorxiv.org/content/10.64898/2026.08.20.744945v1.abstract)
 </div>
@@ -83,7 +83,7 @@ Fabio Gomez-Cano, **Luguang Jiang**, Joshua D Welch, Alexandre P Marand
 
 **[12]** Cell-specific dedifferentiation in Arabidopsis thaliana
 
-Fabio Gomez-Cano\*, **Luguang Jiang**\*, Yoonjin Cho, Mariel Cruz-Gomez, Kook Hui Ryu, Kelsey M Reed, Rachel Rivero, Lane Vitek, Bastiaan OR Bargmann, Alexandre P Marand, et al.
+Fabio Gomez-Cano\*, **Luguang Jiang**\*, Yoonjin Cho, Mariel Cruz-Gomez, Kook Hui Ryu, Kelsey M Reed, Rachel Rivero, Lane Vitek, Bastiaan OR Bargmann, Alexandre P Marand\#
 
 (2026) [**bioRxiv**](https://www.biorxiv.org/content/10.64898/2026.05.21.726904v3.abstract)
 </div>
@@ -96,7 +96,7 @@ Fabio Gomez-Cano\*, **Luguang Jiang**\*, Yoonjin Cho, Mariel Cruz-Gomez, Kook Hu
 
 **[11]** The genetic architecture of cell type–specific cis regulation in maize
 
-Alexandre P Marand, **Luguang Jiang**, Fabio Gomez-Cano, Mark AA Minow, Xuan Zhang, John P Mendieta, Ziliang Luo, Sohyun Bang, Haidong Yan, Cullan Meyer, et al.
+Alexandre P Marand\#, **Luguang Jiang**, Fabio Gomez-Cano, Mark AA Minow, Xuan Zhang, John P Mendieta, Ziliang Luo, Sohyun Bang, Haidong Yan, Cullan Meyer,  Luca Schlegel, Frank Johannes, Robert J. Schmitz\#
 
 (2025) [**bioRxiv**](https://www.biorxiv.org/content/10.1101/2024.08.17.608383v1) [**Science**](https://www.science.org/doi/abs/10.1126/science.ads6601)
 </div>
@@ -109,7 +109,7 @@ Alexandre P Marand, **Luguang Jiang**, Fabio Gomez-Cano, Mark AA Minow, Xuan Zha
 
 **[10]** ZmSSRP1 facilitates the progression of RNA polymerase II and is essential for kernel development in maize
 
-Jin-Yu Wang, Qi Wang, Ye-Xiang Peng, **Luguang Jiang**, Zi-Zheng Lu, Lei-Ming Zheng, Xiao-Han Li, Juan Liu, Jin-Cheng Long, Jing-Han Liu, et al.
+Jinyu Wang\*, Qi Wang\*, Yexiang Peng, **Luguang Jiang**, Zizheng Lu, Leiming Zheng, Xiaohan Li, Juan Liu, Jincheng Long\#, Jinghan Liu\#, Yan He\#
 
 (2025) [**The Plant Cell**](https://academic.oup.com/plcell/article/37/4/koaf071/8102235)
 </div>
@@ -122,7 +122,7 @@ Jin-Yu Wang, Qi Wang, Ye-Xiang Peng, **Luguang Jiang**, Zi-Zheng Lu, Lei-Ming Zh
 
 **[9]** MSH7 confers quantitative variation in pollen fertility and boosts grain yield in maize
 
-**Luguang Jiang**\*, Ting Guo\*, Xinyuan Song, Huan Jiang, Minhui Lu, Jinhong Luo, Vincenzo Rossi, Yan He
+**Luguang Jiang**\*, Ting Guo\*, Xinyuan Song, Huan Jiang, Minhui Lu, Jinhong Luo, Vincenzo Rossi, Yan He\#
 
 (2024) [**Plant Biotechnology Journal**](https://onlinelibrary.wiley.com/doi/full/10.1111/pbi.14272)
 </div>
@@ -135,7 +135,7 @@ Jin-Yu Wang, Qi Wang, Ye-Xiang Peng, **Luguang Jiang**, Zi-Zheng Lu, Lei-Ming Zh
 
 **[8]** ZmRPN1 confers quantitative variation in pollen number and boosts hybrid seed production in maize
 
-Ting Guo\*, **Luguang Jiang**\*, Bo Li, Huan Jiang, Tong‐Xin Zheng, Jin‐Hong Luo, Yan He
+Ting Guo\*, **Luguang Jiang**\*, Bo Li, Huan Jiang, Tong‐Xin Zheng, Jin‐Hong Luo\#, Yan He\#
 
 (2023) [**Plant Biotechnology Journal**](https://onlinelibrary.wiley.com/doi/full/10.1111/pbi.14105)
 </div>
@@ -148,7 +148,7 @@ Ting Guo\*, **Luguang Jiang**\*, Bo Li, Huan Jiang, Tong‐Xin Zheng, Jin‐Hong
 
 **[7]** Metabolic remodeling maintains a reducing environment for rapid activation of the yeast DNA replication checkpoint
 
-Lili Li, Jie Wang, Zijia Yang, Yiling Zhao, Hui Jiang, **Luguang Jiang**, Wenya Hou, Risheng Ye, Qun He, Martin Kupiec, et al.
+Lili Li, Jie Wang, Zijia Yang, Yiling Zhao, Hui Jiang, **Luguang Jiang**, Wenya Hou, Risheng Ye, Qun He, Martin Kupiec, Brian Luke, Qinhong Cao, Zhi Qi, Zhen Li, Huiqiang Lou\# 
 
 (2022) [**The EMBO Journal**](https://link.springer.com/article/10.15252/embj.2021108290)
 </div>
@@ -174,7 +174,7 @@ Lili Li, Jie Wang, Zijia Yang, Yiling Zhao, Hui Jiang, **Luguang Jiang**, Wenya 
 
 **[5]** Genome-wide association study reveals the genetic architecture of root hair length in maize
 
-Lin Liu, **Luguang Jiang**, Jin-Hong Luo, Ai-Ai Xia, Li-Qun Chen, Yan He
+Lin Liu, **Luguang Jiang**, Jin-Hong Luo, Ai-Ai Xia, Li-Qun Chen\#, Yan He\#
 
 (2021) [**BMC Genomics**](https://link.springer.com/article/10.1186/s12864-021-07961-z)
 </div>
