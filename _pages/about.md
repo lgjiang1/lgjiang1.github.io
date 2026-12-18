@@ -233,42 +233,67 @@ Chun Zhang, Qiuying Pang, **Luguang Jiang**, Shoucai Wang, Xiufeng Yan, Sixue Ch
 - *2021*, China Postdoctoral Science Foundation, ¥80,000
 
 <br>
-<div style="text-align:center; overflow:hidden;">
-<svg width="100%" height="40" viewBox="0 0 600 40" preserveAspectRatio="none" style="display:block;">
-  
-<style>
-    
-.helix-move { animation: helix-flow 3s linear infinite; }
-    
-@keyframes helix-flow { from { transform: translateX(0); } to { transform: translateX(-100px); } }
-  
-</style>
-  
-<g class="helix-move">
-    
-<path d="M0 20 Q25 0 50 20 T100 20 T150 20 T200 20 T250 20 T300 20 T350 20 T400 20 T450 20 T500 20 T550 20 T600 20 T650 20 T700 20" fill="none" stroke="#4a90d9" stroke-width="2"/>
-    
-<path d="M0 20 Q25 40 50 20 T100 20 T150 20 T200 20 T250 20 T300 20 T350 20 T400 20 T450 20 T500 20 T550 20 T600 20 T650 20 T700 20" fill="none" stroke="#e07a5f" stroke-width="2"/>
-    
-<g stroke="#999" stroke-width="1" opacity="0.6">
-      
-<line x1="25" y1="10" x2="25" y2="30"/><line x1="75" y1="10" x2="75" y2="30"/>
-      
-<line x1="125" y1="10" x2="125" y2="30"/><line x1="175" y1="10" x2="175" y2="30"/>
-      
-<line x1="225" y1="10" x2="225" y2="30"/><line x1="275" y1="10" x2="275" y2="30"/>
-      
-<line x1="325" y1="10" x2="325" y2="30"/><line x1="375" y1="10" x2="375" y2="30"/>
-      
-<line x1="425" y1="10" x2="425" y2="30"/><line x1="475" y1="10" x2="475" y2="30"/>
-      
-<line x1="525" y1="10" x2="525" y2="30"/><line x1="575" y1="10" x2="575" y2="30"/>
-      
-<line x1="625" y1="10" x2="625" y2="30"/><line x1="675" y1="10" x2="675" y2="30"/>
-    
-</g>
-  
-</g>
-</svg>
+<div style="text-align:center;">
+<svg id="dna-helix" width="180" height="30" viewBox="0 0 240 40" style="display:block; margin:0 auto;"></svg>
 <p style="color:#888; font-size:0.85em; margin-top:6px;">Luguang Jiang · Last updated {{ site.time | date: "%b %Y" }}</p>
 </div>
+<script>
+(function () {
+  
+var svg = document.getElementById('dna-helix');
+  
+if (!svg) return;
+  
+var NS = 'http://www.w3.org/2000/svg', P = 80, A = 14, C = 20, W = 240;
+  
+var cols = [['#5b8def', '#f4b740'], ['#ef6f6c', '#45c4a0']];
+  
+function mk(tag, attrs) { var e = document.createElementNS(NS, tag); for (var k in attrs) e.setAttribute(k, attrs[k]); svg.appendChild(e); return e; }
+  
+var rungs = [];
+  
+for (var x = 5; x < W; x += 10) {
+    
+var c = cols[rungs.length % 2];
+    
+rungs.push({ x: x, a: mk('line', { x1: x, x2: x, stroke: c[0], 'stroke-width': 3.5, 'stroke-linecap': 'round' }), b: mk('line', { x1: x, x2: x, stroke: c[1], 'stroke-width': 3.5, 'stroke-linecap': 'round' }) });
+  
+}
+  
+var s1 = mk('path', { fill: 'none', stroke: '#3b6fb6', 'stroke-width': 3 });
+  
+var s2 = mk('path', { fill: 'none', stroke: '#8e5cc7', 'stroke-width': 3 });
+  
+function frame(t) {
+    
+var ph = t / 1000 * 1.5, d1 = '', d2 = '';
+    
+for (var x = 0; x <= W; x += 4) {
+      
+var y = A * Math.sin(2 * Math.PI * x / P + ph);
+      
+d1 += (x ? 'L' : 'M') + x + ',' + (C + y).toFixed(1);
+      
+d2 += (x ? 'L' : 'M') + x + ',' + (C - y).toFixed(1);
+    
+}
+    
+s1.setAttribute('d', d1); s2.setAttribute('d', d2);
+    
+rungs.forEach(function (r) {
+      
+var y = A * Math.sin(2 * Math.PI * r.x / P + ph);
+      
+r.a.setAttribute('y1', C + y); r.a.setAttribute('y2', C);
+      
+r.b.setAttribute('y1', C); r.b.setAttribute('y2', C - y);
+    
+});
+    
+requestAnimationFrame(frame);
+  
+}
+  
+requestAnimationFrame(frame);
+})();
+</script>
