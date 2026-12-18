@@ -161,7 +161,7 @@ Lili Li, Jie Wang, Zijia Yang, Yiling Zhao, Hui Jiang, **Luguang Jiang**, Wenya 
 
 **[6]** A natural single‐nucleotide polymorphism variant in sulfite reductase influences sulfur assimilation in maize
 
-**Luguang Jiang**\*, Yan Wang\*, Aiai Xia, Qi Wang, Xiaolei Zhang, Joseph M Jez, Zhen Li, Weiming Tan, Yan He
+**Luguang Jiang**\*, Yan Wang\*, Aiai Xia, Qi Wang, Xiaolei Zhang, Joseph M Jez, Zhen Li\#, Weiming Tan\#, Yan He\#
 
 (2021) [**New Phytologist**](https://nph.onlinelibrary.wiley.com/doi/abs/10.1111/nph.17616)
 </div>
@@ -186,7 +186,7 @@ Lin Liu, **Luguang Jiang**, Jin-Hong Luo, Ai-Ai Xia, Li-Qun Chen\#, Yan He\#
 
 **[4]** Characterization of proteome variation during modern maize Breeding
 
-**Luguang Jiang**\*, Bo Li\*, Sheng-Xue Liu, Hong-Wei Wang, Cui-Ping Li, Shu-Hui Song, Mary Beatty, Gina Zastrow-Hayes, Xiao-Hong Yang, Feng Qin, et al.
+**Luguang Jiang**\*, Bo Li\*, Sheng-Xue Liu, Hong-Wei Wang, Cui-Ping Li, Shu-Hui Song, Mary Beatty, Gina Zastrow-Hayes, Xiao-Hong Yang, Feng Qin\#, Yan He\#
 
 (2019) [**Molecular & Cellular Proteomics**](https://www.mcponline.org/article/S1535-9476%2820%2931870-3/fulltext)
 </div>
@@ -198,7 +198,7 @@ Lin Liu, **Luguang Jiang**, Jin-Hong Luo, Ai-Ai Xia, Li-Qun Chen\#, Yan He\#
 
 **[3]** The number of meiotic double-strand breaks influences crossover distribution in Arabidopsis
 
-Ming Xue\*, Jun Wang\*, **Luguang Jiang**\*, Minghui Wang, Sarah Wolfe, Wojciech P Pawlowski, Yingxiang Wang, Yan He
+Ming Xue\*, Jun Wang\*, **Luguang Jiang**\*, Minghui Wang, Sarah Wolfe, Wojciech P Pawlowski\#, Yingxiang Wang\#, Yan He\#
 
 (2018) [**The Plant Cell**](https://academic.oup.com/plcell/article/30/10/2628/6099479)
 </div>
@@ -210,7 +210,7 @@ Ming Xue\*, Jun Wang\*, **Luguang Jiang**\*, Minghui Wang, Sarah Wolfe, Wojciech
 
 **[2]** ZmCom1 is required for both mitotic and meiotic recombination in maize
 
-Yazhong Wang\*, **Luguang Jiang**\*, Ting Zhang, Juli Jing, Yan He
+Yazhong Wang\*, **Luguang Jiang**\*, Ting Zhang, Juli Jing, Yan He\#
 
 (2018) [**Frontiers in Plant Science**](https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2018.01005/full)
 </div>
@@ -222,7 +222,7 @@ Yazhong Wang\*, **Luguang Jiang**\*, Ting Zhang, Juli Jing, Yan He
 
 **[1]** Dihydroxyacid dehydratase is important for gametophyte development and disruption causes increased susceptibility to salinity stress in Arabidopsis
 
-Chun Zhang, Qiuying Pang, **Luguang Jiang**, Shoucai Wang, Xiufeng Yan, Sixue Chen, Yan He
+Chun Zhang\*, Qiuying Pang\*, **Luguang Jiang**, Shoucai Wang, Xiufeng Yan, Sixue Chen\#, Yan He\#
 
 (2015) [**Journal of Experimental Botany**](https://academic.oup.com/jxb/article/66/3/879/480602)
 </div>
