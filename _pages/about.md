@@ -233,6 +233,30 @@ Chun Zhang\*, Qiuying Pang\*, **Luguang Jiang**, Shoucai Wang, Xiufeng Yan, Sixu
 
 - *2021*, China Postdoctoral Science Foundation, ¥80,000
 
+
+<script data-goatcounter="https://lgjiang1.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+
+<p id="visit-stats" style="text-align:center; color:#888; font-size:0.85em;">
+  Visitors today: <span id="vc-today">…</span> · Total visits: <span id="vc-total">…</span>
+</p>
+
+<script>
+(function () {
+  var base = 'https://lgjiang1.goatcounter.com/counter/TOTAL.json';
+  var d = new Date();
+  var today = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  function load(url, id) {
+    fetch(url)
+      .then(function (r) { return r.json(); })
+      .then(function (j) { document.getElementById(id).textContent = j.count || '0'; })
+      .catch(function () { document.getElementById(id).textContent = '-'; });
+  }
+  load(base + '?start=' + today, 'vc-today');
+  load(base, 'vc-total');
+})();
+</script>
+
 <br>
 <p style="text-align:center; color:#888; font-size:0.85em;">
 <svg class="dna-helix" width="54" height="18" viewBox="0 0 120 40" style="vertical-align:middle; margin-right:8px;"></svg>Luguang Jiang · Last updated {{ site.time | date: "%b %Y" }}<svg class="dna-helix" width="54" height="18" viewBox="0 0 120 40" style="vertical-align:middle; margin-left:8px;"></svg>
